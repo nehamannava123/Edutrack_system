@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register Student</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #43e97b, #38f9d7); /* GREEN THEME */
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 400px;
+            margin: 80px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="password"]:focus {
+            border-color: #43e97b;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            background: #43e97b;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background: #28a745;
+        }
+
+        .back a {
+            display: block;
+            margin-top: 15px;
+            padding: 10px;
+            text-decoration: none;
+            background: #43e97b;
+            color: white;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .back a:hover {
+            background: #28a745;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>🎓 Register Student</h2>
+
+    <form action="register" method="post">
+        <input type="text" name="name" placeholder="Enter Name" required>
+        <input type="email" name="email" placeholder="Enter Email" required>
+        <input type="text" name="course" placeholder="Enter Course" required>
+        <input type="password" name="password" placeholder="Enter Password" required>
+
+        <input type="submit" value="Register">
+    </form>
+
+    <div class="back">
+        <a href="/StudentManagement/index.html">⬅ Back to Home</a>
+    </div>
+</div>
+
+</body>
+</html>
